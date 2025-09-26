@@ -132,7 +132,7 @@ const ReportingInterface = () => {
           </div>
 
           {/* Reporting Form */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 w-[85%] lg:w-full">
             <Card className="shadow-ocean">
               <CardHeader>
                 <CardTitle className="flex items-center">

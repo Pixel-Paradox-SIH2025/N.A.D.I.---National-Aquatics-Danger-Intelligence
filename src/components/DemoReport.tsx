@@ -146,7 +146,7 @@ const DemoReport = () => {
                     <h3 className="font-semibold text-lg mb-3">
                       Threat Assessment Map
                     </h3>
-                    <div className="w-[95%] md:w-full">
+                    <div className="w-[85%] md:w-full">
                       <div className="h-48 bg-gradient-to-br from-blue-50 to-blue-100 dark:from-slate-800 dark:to-slate-900 rounded-lg border-2 border-dashed border-border flex items-center justify-center">
                         <div className="text-center">
                           <MapPin className="h-8 w-8 mx-auto mb-2 text-muted-foreground" />
@@ -186,7 +186,7 @@ const DemoReport = () => {
                 {/* Right Column - Hero Image and Data Sources */}
                 <div className="lg:col-span-2 space-y-6">
                   {/* Hero Image */}
-                  <div className="relative w-[95%] md:w-full  h-80 bg-gradient-to-br from-slate-600 to-slate-800 rounded-lg overflow-hidden hover-lift">
+                  <div className="relative w-[85%] md:w-full  h-80 bg-gradient-to-br from-slate-600 to-slate-800 rounded-lg overflow-hidden hover-lift">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                     <div className="absolute bottom-4 left-4 text-white">
                       <Badge
@@ -217,7 +217,7 @@ const DemoReport = () => {
                       Data Source Breakdown
                     </h3>
 
-                    <div className="grid grid-cols-3 gap-4 w-[95%] md:w-full">
+                    <div className="grid grid-cols-3 gap-4 w-[85%] md:w-full">
                       {/* App Reports */}
                       <Card className="text-center p-4 hover-lift interactive-scale glass-card">
                         <Smartphone className="h-8 w-8 mx-auto mb-2 text-accent animate-pulse-soft" />
@@ -285,7 +285,7 @@ const DemoReport = () => {
                   </Card>
 
                   {/* Report Metadata */}
-                  <div className="flex items-center justify-between w-[95%] md:w-full gap-4 text-[8px] md:text-sm text-muted-foreground border-t pt-4">
+                  <div className="flex items-center justify-between w-[85%] md:w-full gap-4 text-[8px] md:text-sm text-muted-foreground border-t pt-4">
                     <div className="flex items-center gap-2">
                       <span>Report ID: {reportData.reportId}</span>
                       <span>
