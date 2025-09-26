@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* N.A.D.I. Design System - Ocean Intelligence Platform
+All colors MUST be HSL - Coastal safety & emergency response theme
+*/
+*{
+  font-family: "DM Sans", sans-serif;;
+}
+
+
+@layer base {
+  :root {
+    /* Base Ocean Theme */
+    --background: 210 25% 98%;
+    --foreground: 215 25% 8%;
+
+    /* Card System */
+    --card: 210 40% 98%;
+    --card-foreground: 215 25% 8%;
+
+    /* Popover System */
+    --popover: 210 40% 98%;
+    --popover-foreground: 215 25% 8%;
+
+    /* Ocean Primary - Deep Navy Blue */
+    --primary: 215 100% 15%;
+    --primary-foreground: 210 40% 98%;
+    
+    /* Coastal Secondary - Light Ocean Blue */
+    --secondary: 200 50% 94%;
+    --secondary-foreground: 215 25% 15%;
+
+    /* Muted Ocean Tones */
+    --muted: 200 20% 92%;
+    --muted-foreground: 200 10% 45%;
+
+    /* Intelligence Accent - Bright Ocean */
+    --accent: 195 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Emergency Alert System */
+    --destructive: 15 85% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 100%;
+    --success: 145 65% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Interface Elements */
+    --border: 200 25% 88%;
+    --input: 200 25% 94%;
+    --ring: 195 85% 55%;
+
+    --radius: 0.5rem;
+
+    /* Advanced Design Tokens */
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    --gradient-emergency: linear-gradient(135deg, hsl(var(--destructive)), hsl(var(--warning)));
+    --gradient-surface: linear-gradient(180deg, hsl(var(--background)), hsl(var(--secondary)));
+    --gradient-intelligence: linear-gradient(45deg, hsl(var(--accent)), hsl(215 85% 65%));
+    
+    /* Professional Shadows */
+    --shadow-ocean: 0 10px 30px -10px hsl(var(--primary) / 0.3);
+    --shadow-intelligence: 0 0 40px hsl(var(--accent) / 0.2);
+    --shadow-emergency: 0 5px 20px -5px hsl(var(--destructive) / 0.4);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Sidebar System */
+    --sidebar-background: 215 30% 96%;
+    --sidebar-foreground: 215 25% 25%;
+    --sidebar-primary: 215 100% 15%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 200 40% 92%;
+    --sidebar-accent-foreground: 215 25% 15%;
+    --sidebar-border: 200 25% 85%;
+    --sidebar-ring: 195 85% 55%;
+  }
+
+  .dark {
+    /* Dark Ocean Intelligence Theme */
+    --background: 215 35% 6%;
+    --foreground: 210 40% 95%;
+
+    --card: 215 30% 8%;
+    --card-foreground: 210 40% 95%;
+
+    --popover: 215 30% 8%;
+    --popover-foreground: 210 40% 95%;
+
+    --primary: 195 85% 65%;
+    --primary-foreground: 215 35% 6%;
+
+    --secondary: 215 25% 12%;
+    --secondary-foreground: 210 40% 95%;
+
+    --muted: 215 20% 15%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 195 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 15 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 35 90% 60%;
+    --warning-foreground: 0 0% 100%;
+    --success: 145 65% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 215 25% 18%;
+    --input: 215 25% 15%;
+    --ring: 195 85% 55%;
+
+    /* Dark Gradients */
+    --gradient-ocean: linear-gradient(135deg, hsl(215 35% 8%), hsl(var(--accent)));
+    --gradient-emergency: linear-gradient(135deg, hsl(var(--destructive)), hsl(var(--warning)));
+    --gradient-surface: linear-gradient(180deg, hsl(var(--background)), hsl(var(--secondary)));
+    --gradient-intelligence: linear-gradient(45deg, hsl(var(--accent)), hsl(195 85% 70%));
+
+    /* Dark Sidebar */
+    --sidebar-background: 215 40% 5%;
+    --sidebar-foreground: 210 30% 85%;
+    --sidebar-primary: 195 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 12%;
+    --sidebar-accent-foreground: 210 30% 85%;
+    --sidebar-border: 215 25% 15%;
+    --sidebar-ring: 195 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  /* Professional Typography */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  /* Custom Scroll Styles */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent/60 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent;
+  }
+}
+
+/* Enhanced Utility Classes */
+@layer utilities {
+  .gradient-ocean {
+    background: var(--gradient-ocean);
+  }
+  
+  .gradient-emergency {
+    background: var(--gradient-emergency);
+  }
+  
+  .gradient-surface {
+    background: var(--gradient-surface);
+  }
+  
+  .gradient-intelligence {
+    background: var(--gradient-intelligence);
+  }
+  
+  .shadow-ocean {
+    box-shadow: var(--shadow-ocean);
+  }
+  
+  .shadow-intelligence {
+    box-shadow: var(--shadow-intelligence);
+  }
+  
+  .shadow-emergency {
+    box-shadow: var(--shadow-emergency);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  .text-gradient-ocean {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+  
+  .text-gradient-emergency {
+    @apply bg-gradient-to-r from-destructive to-warning bg-clip-text text-transparent;
+  }
+  
+  .animate-pulse-soft {
+    animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .glass-card {
+    @apply bg-background/80 backdrop-blur-xl border border-white/10;
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl;
+  }
+  
+  .interactive-scale {
+    @apply transition-transform duration-200 hover:scale-105 active:scale-95;
+  }
+  
+  .glow-ring {
+    @apply ring-2 ring-accent/50 ring-offset-2 ring-offset-background;
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px hsl(var(--accent) / 0.5);
+  }
+  to {
+    box-shadow: 0 0 30px hsl(var(--accent) / 0.8), 0 0 40px hsl(var(--accent) / 0.3);
+  }
+}
