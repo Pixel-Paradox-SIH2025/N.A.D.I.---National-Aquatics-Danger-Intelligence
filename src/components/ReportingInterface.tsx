@@ -114,7 +114,7 @@ const ReportingInterface = () => {
             ))}
 
             {/* Emergency Contact */}
-            <Card className="border-destructive/20 bg-destructive/5">
+            <Card className="w-[90%] md:w-full border-destructive/20 bg-destructive/5">
               <CardHeader>
                 <CardTitle className="text-destructive flex items-center">
                   <Shield className="h-5 w-5 mr-2" />
