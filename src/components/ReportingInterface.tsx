@@ -82,7 +82,7 @@ const ReportingInterface = () => {
             {reportingMethods.map((method) => (
               <Card 
                 key={method.id}
-                className={`cursor-pointer transition-all w-[90%] duration-300 hover:shadow-intelligence ${
+                className={`cursor-pointer transition-all w-[90%] md:w-full duration-300 hover:shadow-intelligence ${
                   selectedMethod === method.id ? 'ring-2 ring-accent border-accent' : ''
                 }`}
                 onClick={() => setSelectedMethod(method.id)}
@@ -132,7 +132,7 @@ const ReportingInterface = () => {
           </div>
 
           {/* Reporting Form */}
-          <div className="lg:col-span-2 w-full">
+          <div className="lg:col-span-2 w-[95%] md:w-full">
             <Card className="shadow-ocean">
               <CardHeader>
                 <CardTitle className="flex items-center">
