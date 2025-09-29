@@ -147,13 +147,19 @@ const DemoReport = () => {
                       Threat Assessment Map
                     </h3>
                     <div className="w-[85%] md:w-full">
-                      <div className="h-48 bg-gradient-to-br from-blue-50 to-blue-100 dark:from-slate-800 dark:to-slate-900 rounded-lg border-2 border-dashed border-border flex items-center justify-center">
-                        <div className="text-center">
-                          <MapPin className="h-8 w-8 mx-auto mb-2 text-muted-foreground" />
-                          <p className="text-sm text-muted-foreground">
+                      <div className="h-48 bg-gradient-to-br overflow-hidden relative from-blue-50 to-blue-100 dark:from-slate-800 dark:to-slate-900 rounded-lg border-2 border-dashed border-border flex items-center justify-center">
+                      <img
+                      src="/Map.png"
+                      alt="Coastal Storm"
+                      className="w-full h-full absolute left-0 top-0 object-cover"
+                    />
+                    <div className="bg-black/40 absolute w-full h-full"/>
+                        <div className="text-center z-10">
+                          <MapPin className="h-8 w-8 mx-auto mb-2 text-white" />
+                          <p className="text-sm text-white">
                             Interactive Threat Map
                           </p>
-                          <p className="text-xs text-muted-foreground">
+                          <p className="text-xs text-white">
                             Heat map visualization
                           </p>
                         </div>
@@ -187,6 +193,11 @@ const DemoReport = () => {
                 <div className="lg:col-span-2 space-y-6">
                   {/* Hero Image */}
                   <div className="relative w-[85%] md:w-full  h-80 bg-gradient-to-br from-slate-600 to-slate-800 rounded-lg overflow-hidden hover-lift">
+                    <img
+                      src="/Map.png"
+                      alt="Coastal Storm"
+                      className="w-full h-full absolute left-0 top-0 object-cover"
+                    />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                     <div className="absolute bottom-4 left-4 text-white">
                       <Badge
@@ -204,7 +215,7 @@ const DemoReport = () => {
                       </p>
                     </div>
                     <div className="absolute top-4 right-4">
-                      <Badge className="bg-white/20 text-white glow-ring">
+                      <Badge className="bg-black/70 text-white glow-ring">
                         Confidence: {reportData.confidence}%
                       </Badge>
                     </div>
